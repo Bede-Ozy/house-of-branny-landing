@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Of Branny | Landing</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#204bb4',
+                            black: '#000666',
+                            blue: '#204bb4',
+                            red: '#e93222',
+                            burgundy: '#901b14',
+                            cream: '#ffffff'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['DM Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-brand-black text-white font-sans font-light selection:bg-brand-red selection:text-white">
+    <!-- Loader -->
+    <div id="loader">
+        <div class="text-center">
+            <h1 class="font-serif text-2xl tracking-[0.5em] mb-4 uppercase text-white">House Of Branny</h1>
+            <div class="w-48 h-px bg-white/10 mx-auto overflow-hidden">
+                <div class="loader-line h-full w-0 bg-brand-red"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Grain Overlay -->
+    <div class="grain"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 text-white">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-widest uppercase">House Of Branny</a>
+            <div class="hidden md:flex space-x-8 uppercase text-xs tracking-[0.2em] font-medium">
+                <a href="landing.html" class="relative group text-brand-red transition-colors">
+                    Landing
+                    <span
+                        class="absolute -bottom-2 left-0 w-full h-[1px] bg-brand-red transition-all duration-300"></span>
+                </a>
+                <a href="brand_voice.html" class="relative group hover:text-brand-red transition-colors">
+                    Brand Voice
+                    <span
+                        class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-red transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="index.html#motion" class="relative group hover:text-brand-red transition-colors">
+                    Motion
+                    <span
+                        class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-red transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </div>
+            <button class="md:hidden">
+                <span class="block w-6 h-0.5 bg-white mb-1.5"></span>
+                <span class="block w-6 h-0.5 bg-white"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section
+            class="min-h-screen flex flex-col justify-center items-center relative overflow-hidden px-6 bg-brand-black">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-brand-navy/20 to-brand-black z-0"></div>
+
+            <div class="container mx-auto text-center z-10 pt-20">
+                <h2 class="hero-subtitle font-serif text-4xl md:text-7xl mb-6 opacity-0 translate-y-4">
+                    House Of Branny
+                </h2>
+                <h1
+                    class="hero-title text-xl md:text-3xl font-light mb-8 leading-tight opacity-0 translate-y-10 text-brand-red uppercase tracking-widest">
+                    Where Heritage Meets Modern Elegance
+                </h1>
+                <p
+                    class="hero-description text-lg md:text-xl text-gray-400 font-light mb-16 opacity-0 translate-y-4 font-serif italic">
+                    From thread to trend — seamlessly.
+                </p>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-50">
+                <span class="text-[10px] uppercase tracking-widest mb-4">Scroll</span>
+                <div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+            </div>
+        </section>
+
+        <!-- Intro -->
+        <section class="py-32 bg-white text-brand-black">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="reveal grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <p class="text-2xl md:text-3xl leading-relaxed font-light mb-8">
+                            House Of Branny is a premium Nigerian fashion house where authentic textiles and
+                            contemporary style exist in perfect harmony.
+                        </p>
+                        <div class="font-serif text-xl space-y-2 text-brand-red italic">
+                            <p>We curate.</p>
+                            <p>We refine.</p>
+                            <p>We complete.</p>
+                        </div>
+                    </div>
+                    <div class="relative h-[600px] border border-brand-navy/10 p-2">
+                        <img src="public/assets/women/Ladies.jpg" alt="House of Branny Women"
+                            class="w-full h-full object-cover grayscale opacity-90 hover:grayscale-0 transition-all duration-700">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Your Style -->
+        <section class="py-32 bg-brand-navy/5">
+            <div class="container mx-auto px-6 max-w-5xl text-center">
+                <div class="reveal mb-20">
+                    <h2 class="font-serif text-4xl md:text-6xl mb-6 text-brand-black">Your Style. Your Way.</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
+                        Fashion is personal. It should reflect who you are — not who you are told to be. At House Of
+                        Branny, we collaborate with your vision.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="reveal group relative overflow-hidden h-[500px]">
+                        <img src="public/assets/men/men-all-black-pant-shirt-classic.jpg"
+                            alt="Rich Ankara to Intricate Lace"
+                            class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700">
+                        <div
+                            class="absolute inset-0 bg-brand-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            <p class="text-white text-xl font-serif italic px-8">From rich Ankara to intricate lace.</p>
+                        </div>
+                    </div>
+                    <div class="reveal group relative overflow-hidden h-[500px]">
+                        <img src="public/assets/women/ladies-flay-skirt-classic.jpg" alt="Contemporary ready-to-wear"
+                            class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700">
+                        <div
+                            class="absolute inset-0 bg-brand-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            <p class="text-white text-xl font-serif italic px-8">From contemporary ready-to-wear to
+                                statement shoes and refined bags.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal mt-20 text-xl font-light text-brand-navy">
+                    <p class="mb-2">Everything works together.</p>
+                    <p class="mb-6">Everything feels intentional.</p>
+                    <p class="font-serif text-2xl text-brand-red italic">Designed for your story.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heritage -->
+        <section class="py-32 bg-brand-black text-white">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="reveal grid md:grid-cols-2 gap-20 items-center">
+                    <div class="order-2 md:order-1 grid grid-cols-2 gap-4">
+                        <img src="public/assets/men/mens white classic two-piece.jpg" alt="Craftsmanship"
+                            class="w-full h-64 object-cover object-top opacity-80 hover:opacity-100 transition-opacity">
+                        <img src="public/assets/women/cba5e7dedbc9ec576d3fe9d9f7174622.jpg" alt="Heritage"
+                            class="w-full h-64 object-cover opacity-80 hover:opacity-100 transition-opacity mt-8">
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <h2 class="text-xs uppercase tracking-[0.4em] text-brand-red mb-4">Craftsmanship</h2>
+                        <h3 class="font-serif text-4xl md:text-5xl mb-8 leading-tight">Rooted in Heritage.<br>Refined
+                            for Today.</h3>
+                        <div class="space-y-6 text-gray-400 font-light text-lg">
+                            <p>We honor craftsmanship.</p>
+                            <ul class="space-y-2 border-l border-brand-red/30 pl-6">
+                                <li>Every fabric carries history.</li>
+                                <li>Every stitch reflects quality.</li>
+                                <li>Every collection is thoughtfully curated.</li>
+                            </ul>
+                            <p class="pt-4">We believe you should never have to choose between tradition and modern
+                                elegance.</p>
+                            <p class="text-white font-medium text-xl">Here, you have both.</p>
+                        </div>
+                        <div
+                            class="mt-12 flex flex-col md:flex-row gap-6 font-serif italic text-sm text-brand-red uppercase tracking-widest">
+                            <span>Authentic textiles.</span>
+                            <span>Timeless craftsmanship.</span>
+                            <span>Elevated styling.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Complete Fashion House -->
+        <section class="py-32 bg-white text-brand-black">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="reveal text-center mb-20">
+                    <h2 class="font-serif text-4xl md:text-5xl mb-6">A Complete Fashion House</h2>
+                    <p class="text-xl font-light text-gray-600 mb-2">Fashion should not feel fragmented.</p>
+                    <p class="text-lg text-gray-500">You should not have to search in different places for one complete
+                        look.</p>
+                </div>
+
+                <div class="reveal bg-brand-navy/5 border border-brand-navy/10 p-12 md:p-16 relative">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white px-6">
+                        <span class="text-xs uppercase tracking-[0.3em] text-brand-red font-bold">At House Of Branny, we
+                            offer:</span>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-10">
+                        <div class="flex items-start">
+                            <span class="text-brand-red mr-4 text-xl">01</span>
+                            <p class="text-lg">Premium Ankara and luxury lace</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-brand-red mr-4 text-xl">02</span>
+                            <p class="text-lg">Contemporary ready-to-wear for men and women</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-brand-red mr-4 text-xl">03</span>
+                            <p class="text-lg">Elegant shoes and bags</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-brand-red mr-4 text-xl">04</span>
+                            <p class="text-lg">Personalized customer service</p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="mt-16 text-center font-serif text-2xl text-brand-navy italic border-t border-brand-navy/10 pt-10">
+                        From concept to creation — consider it done.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Occasions & Quality -->
+        <section class="py-0 flex flex-col md:flex-row">
+            <!-- Left: Occasions -->
+            <div class="w-full md:w-1/2 bg-brand-black text-white p-20 flex flex-col justify-center">
+                <div class="reveal">
+                    <h3 class="font-serif text-3xl mb-10">Designed for Every Occasion</h3>
+                    <ul class="space-y-4 text-brand-red/80 font-serif italic text-2xl mb-10">
+                        <li>Weddings.</li>
+                        <li>Celebrations.</li>
+                        <li>Boardrooms.</li>
+                        <li>Weekends.</li>
+                    </ul>
+                    <p class="text-lg font-light mb-4">Life moves. Your style should move with it.</p>
+                    <p class="text-gray-400 font-light mb-8">Our collections are versatile, structured, and
+                        occasion-ready.</p>
+                    <p class="text-xl uppercase tracking-widest text-brand-red">Complete elegance — without compromise.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right: Quality -->
+            <div class="w-full md:w-1/2 bg-brand-navy/5 text-brand-black p-20 flex flex-col justify-center">
+                <div class="reveal">
+                    <h3 class="font-serif text-3xl mb-10 text-brand-black">Quality Over Quantity</h3>
+                    <div class="space-y-2 mb-10 text-xl font-light border-l-2 border-brand-navy pl-6">
+                        <p class="text-brand-black">We do not chase volume.</p>
+                        <p class="font-bold text-brand-black">We curate value.</p>
+                    </div>
+                    <p class="text-gray-600 mb-2">Each piece is selected with intention.</p>
+                    <p class="text-gray-600 mb-10">Each collection reflects our standards.</p>
+                    <p class="font-serif italic text-2xl text-brand-red">Because individuality deserves quality.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sanctuary -->
+        <section class="py-32 bg-white relative overflow-hidden text-center">
+            <div class="container mx-auto px-6 max-w-4xl relative z-10">
+                <div class="reveal">
+                    <h2 class="text-xs uppercase tracking-[0.4em] text-gray-400 mb-8">More Than a Store</h2>
+                    <h3 class="font-serif text-4xl md:text-5xl mb-12 text-brand-black">House Of Branny is a fashion
+                        sanctuary.</h3>
+
+                    <div class="text-xl md:text-2xl font-light text-gray-700 space-y-4 mb-16">
+                        <p>A space where heritage meets structure.</p>
+                        <p>Where creativity meets clarity.</p>
+                        <p>Where style feels complete.</p>
+                    </div>
+
+                    <div class="inline-block border border-brand-red p-8 mb-16">
+                        <p class="text-brand-red uppercase tracking-widest text-sm mb-2">This is not fast fashion.</p>
+                        <p class="font-serif italic text-2xl text-brand-black">This is curated expression.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-40 bg-brand-black text-center border-t border-white/5 relative">
+            <div class="absolute inset-0 z-0 bg-brand-navy/10"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="reveal max-w-3xl mx-auto">
+                    <h2 class="font-serif text-5xl md:text-6xl text-white mb-12">Step Into Your Signature Style</h2>
+
+                    <div class="space-y-4 text-xl text-gray-400 font-light mb-16">
+                        <p>Discover fabrics that speak.</p>
+                        <p>Explore collections that elevate.</p>
+                        <p class="text-white">Define your presence — completely.</p>
+                    </div>
+
+                    <a href="index.html"
+                        class="inline-block px-12 py-5 bg-white text-brand-black uppercase text-xs tracking-[0.2em] font-bold hover:bg-brand-red hover:text-white transition-all duration-300 mb-12">
+                        Visit House Of Branny
+                    </a>
+
+                    <p class="font-serif italic text-brand-red text-xl">Curated for your story</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="bg-brand-black text-white py-12 border-t border-white/5 text-center text-[10px] tracking-[0.2em] uppercase text-white/50">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2024 House of Branny. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP & Core Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
